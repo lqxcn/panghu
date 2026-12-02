@@ -62,13 +62,23 @@
             "jar": "https://ghfast.top/https://raw.githubusercontent.com/goodcommunication/mydm/main/danmu-spider-native.jar",
             "ext": {
                 "apiUrls": [
-                    "https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick|公益源",
-                    "https://logo.saodu.work:8888/87654321|公益源1",
-                    "https://danmu.0000996.xyz/87654321|公益源2",
-                    "https://dm.longemby.com/longemby|公益源3",
-                    "https://uzdm.616222.xyz|uz公益源4",
-                    "https://dm.ljiaovm.com/luosen|公益源5",
-                    "http://ecs.dysobo.cn:9321/87654321|公益ecs"
+                    "https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick|公益源1",
+                    "https://logo.saodu.work:8888/87654321|公益源2",
+                    "https://danmu.0000996.xyz/87654321|公益源3",
+                    "https://dm.longemby.com/longemby|公益源4",
+                    "https://uzdm.616222.xyz|公益源5",
+                    "https://dm.ljiaovm.com/luosen|公益源6",
+                    "http://ecs.dysobo.cn:9321/87654321|公益源7",
+                    "https://danmu.qianting168.com/456765847636987622146901|公益源8",
+                    "https://dandan.wenjian.de/wenjian|公益源9",
+                    "https://danmu.0000996.xyz/|公益源10",
+                    "https://dmfl.us.ci/|公益源11",
+                    "https://danmu.cynn.top/cynnsq|公益源12",
+                    "https://dm.taotu.ink/87654321|公益源13",
+                    "https://dm.66608880.xyz/87654321|公益源14",
+                    "https://logvar.hhht.cc.cd/87654321|公益源15",
+                    "https://danmu.cynn.top/cynnsq|公益源16",
+                   "https://logvardm.278612356.xyz/steven|公益源17"
                 ],
                 "titleMappingsUrl": "https://ghfast.top/https://raw.githubusercontent.com/goodcommunication/mydm/main/yins.json",
                 "filter": "./lib/douban.json"
@@ -188,11 +198,35 @@
             "api": "./py/剧透社.py"
         },
         {
+            "key": "下饭",
+            "name": "🎞剧下饭|影视",
+            "type": 3,
+            "api": "csp_JuXiaFan",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },        
+        {
             "key": "看剧AI",
             "name": "🎞看剧|影视",
             "type": 3,
             "api": "./js/看剧AI.js"
         },
+        {
+      "key": "酷客影院",
+      "name": "🎞酷客|影视",
+      "type": 3,
+      "api": "./py/酷客影院.py"
+        },
+        {
+            "key": "米诺",
+            "name": "🎞米诺|影视",
+            "type": 3,
+            "api": "csp_AppMN",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },                            
         {
             "key": "山有木兮",
             "name": "🎞木兮|影视",
@@ -239,13 +273,28 @@
             "name": "🎞山楂|影视",
             "type": 3,
             "api": "./py/山楂4K.py"
-        }, 
+        },
+        {
+            "key": "师兄影视",
+            "name": "🎞师兄|影视",
+            "type": 3,
+            "api": "./py/师兄.py"
+        },                     
         {
             "key": "小鸡看看",
             "name": "🎞小鸡|影视",
             "type": 3,
             "api": "./py/小鸡看看.py"
-        },             
+        },
+        {
+            "key": "一起影视",
+            "name": "🎞一起看|影视",
+            "type": 3,
+            "api": "csp_AppYQK",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },                     
         {
             "key": "影探4K",
             "name": "🎞影探|影视",
